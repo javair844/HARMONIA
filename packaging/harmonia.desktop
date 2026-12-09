@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=HARMONIA
+GenericName=Music Player
+GenericName[fa]=پخش‌کننده موسیقی
+Comment=Advanced Neon Music Player
+Comment[fa]=پخش‌کننده پیشرفته موسیقی نئون
+Exec=harmonia %U
+Icon=harmonia
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=music;player;neon;audio;library;equalizer;
+MimeType=audio/mpeg;audio/flac;audio/ogg;audio/x-wav;audio/mp4;audio/x-m4a;audio/aac;
+StartupNotify=true
+StartupWMClass=HARMONIA
